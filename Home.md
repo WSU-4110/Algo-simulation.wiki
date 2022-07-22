@@ -12,6 +12,8 @@ Welcome to the Algo-simulation wiki! The Algo-simulation is a web-based visualiz
 * Fehim Perzovic
 * Joshua Peete
 
+***
+
 **Technology:**
 * HTML
 * CSS
