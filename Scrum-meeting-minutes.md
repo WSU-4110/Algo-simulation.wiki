@@ -1,4 +1,4 @@
-Meeting 1 (05/17/22) 
+## Meeting 1 (05/17/22)</br> 
 From 8:00pm – 9;30pm
 Members Present:
 ALL
