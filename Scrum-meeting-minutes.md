@@ -1,5 +1,5 @@
-## Meeting 1 (05/17/22)</br> 
-From 8:00pm – 9;30pm
+## Meeting 1 (05/17/22)
+From 8:00pm – 9;30pm</br>
 Members Present:
 ALL
 Meeting Notes:
